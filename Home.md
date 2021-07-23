@@ -1,3 +1,4 @@
+Apidwalin/labelImg-master:.travis.yml@189cc9a
 # vim: set ts=2 et:
 
 # run xvfb with 32-bit color
@@ -51,8 +52,7 @@ jobs:
 
 script:
   - exit 0
- คัดลอก labelImg-master: .travis.yml
- สร้างการกำหนดค่า
+ Build Config
 {
   "language": "ruby",
   "os": [
@@ -122,3 +122,4 @@ script:
     "exit 0"
   ]
 }
+ Copy build config
